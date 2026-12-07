@@ -1,34 +1,28 @@
 ![cover](cover.svg)
 
-# The Free Massage Pause-and-Upsell: The Psychology Behind It
+# The free massage with a paid second half
 
-> **TL;DR:** The reel's idea: give away free 30-minute massages, tell the client up front you'll pause halfway, and offer the rest at a set price. Every piece of that has real psychology behind it: a free gift, a relaxed client, a good experience cut off in the middle. Saying the price in advance is smart, since it takes the "ambush" feeling out of it. The weak spot isn't the pause. It's who "free" pulls in: bargain hunters who rarely come back at full price. In the model, being picky about *who* gets the free session matters more than anything you say on the table.
+A reel by [@elliotmanson_](https://www.instagram.com/reel/DeajmNQzkIk/) pitched this to massage and facial businesses: give away free 30-minute sessions, explain at the start that you'll pause halfway and offer the rest at a set price, and keep doing it until repeat clients fill your calendar. I went through the psychology one piece at a time and most of it checks out. A free offer gets bookings, a relaxed client says yes more easily, and cutting off something pleasant makes people want the rest. Telling the client the price before they lie down is the smartest detail in the whole script. Where I think it goes wrong is who "free" brings in. The studies on free trials and daily deals say those customers rarely come back at full price, and in my model that matters more than anything said on the table.
 
-**Spark:** [Instagram reel by @elliotmanson_](https://www.instagram.com/reel/DeajmNQzkIk/) · **Angle:** case study (psychology deep dive) · **Date:** 2026-10-13
+## What the reel says, and what the industry replied
 
-## The claim vs. reality
+The pitch is simple. Before the session you tell the client that at the halfway mark you'll stop and ask if they want to keep going, and you give them the price. Because they know it's coming they can relax, and there's no surprise bill. A free session is easy to market, people get to try your work, and the regulars eventually take over your schedule.
 
-**What the reel says:** if you want to grow a massage or facial business, the one thing to do is give away free 30-minute sessions with an option to upgrade halfway through. Before you start, you explain how it works: at the halfway mark you'll pause, ask if they want to keep going, and here's the price. Because they know what's coming, they can relax. No surprise bill. A free session is easy to market, people get to find out if they like your work, and you keep going until repeat clients fill your calendar.
+The most-liked comments came from people in the industry, and they disagreed. Free offers bring in price-sensitive clients who want discounts and don't stay. One therapist said their 30-minute service had the fewest bookings and the worst retention of anything they sold. Short sessions that might become long ones are also hard to schedule, and one commenter called the whole plan "a great way to burn out as a practitioner."
 
-**What the comments said:** the most-liked replies came from people in the industry, and they pushed back hard. Free offers pull in price-sensitive clients who want discounts and don't stick around. One therapist said their 30-minute service had the fewest bookings and the worst retention of anything they offered. Short sessions that might turn into long ones also make scheduling a mess. Another commenter called it "a great way to burn out as a practitioner."
-
-**What the research says:**
+This is how each piece of the tactic holds up against the research:
 
 | Piece of the tactic | Psychology it uses | Evidence | Verdict |
 |---|---|---|---|
-| "Free" first session | Zero-price effect | Strong: a price of zero changes choices far more than a one-cent drop [1] | ✅ Fills the calendar |
-| Gift → paid rebook | Reciprocity | Robust classic effect [2], but obligation fades once the debt is repaid | ✅ Real, short-lived |
-| Pause while they're relaxed | Hot-cold empathy gap | Visceral states push the value of "more now" up [3] | ✅ Real; telling them in advance makes it fairer |
-| Cutting off a pleasant experience | Interruption, endowment, Zeigarnik | Breaks can make the rest of a massage *more* enjoyable [4]; giving up something you already have feels like a loss [5] | ✅ Clever |
-| Who shows up for free | Adverse selection | Free-trial customers had 59% lower lifetime value [6]; ~20% of daily-deal users returned at full price [7] | ❌ The biggest hidden cost |
-| Price disclosed before they lie down | Persuasion knowledge, reactance | A tactic that is spotted gets discounted [8]; disclosing it in advance avoids the surprise [9] | ✅ The reel's best detail |
-| Reviews and word of mouth | Selection again | Daily-deal merchants saw lower Yelp ratings afterwards [10] | ⚠️ Mixed |
+| "Free" first session | Zero-price effect | Strong: a price of zero changes choices far more than a one-cent drop [1] | Works: fills the calendar |
+| Gift → paid rebook | Reciprocity | Robust classic effect [2], but obligation fades once the debt is repaid | Real but short-lived |
+| Pause while they're relaxed | Hot-cold empathy gap | Visceral states push the value of "more now" up [3] | Real; telling them in advance makes it fairer |
+| Cutting off a pleasant experience | Interruption, endowment, Zeigarnik | Breaks can make the rest of a massage *more* enjoyable [4]; giving up something you already have feels like a loss [5] | Clever |
+| Who shows up for free | Adverse selection | Free-trial customers had 59% lower lifetime value [6]; ~20% of daily-deal users returned at full price [7] | The biggest hidden cost |
+| Price disclosed before they lie down | Persuasion knowledge, reactance | A tactic that is spotted gets discounted [8]; disclosing it in advance avoids the surprise [9] | The reel's best detail |
+| Reviews and word of mouth | Selection again | Daily-deal merchants saw lower Yelp ratings afterwards [10] | Mixed |
 
-He's right that the mechanism works in the moment, and saying the price up front is the right call. What he skips is selection: who a free offer actually brings in, and how many of them ever pay full price. The part the evidence (and the commenters) push back on is the promise that repeat clients will fill you up before the free sessions wear you out.
-
-## How it works
-
-**In-session loop**: built to get a "yes" in the moment.
+There are really two loops running at once. The reel only describes the first.
 
 ```mermaid
 flowchart LR
@@ -39,8 +33,6 @@ flowchart LR
     style C fill:#f6d7c3,color:#111
 ```
 
-**Selection loop**: decides whether the business grows.
-
 ```mermaid
 flowchart LR
     A["Free<br/>offer"] -->|"zero price"| B["Mostly<br/>bargain hunters"]
@@ -50,59 +42,37 @@ flowchart LR
     style E fill:#e5e5e5,color:#111
 ```
 
-Both loops run at the same time. The reel only talks about the first one. The second one decides whether you actually grow.
+One gets a yes in the moment. The other decides whether the business grows.
 
-## Deep dive
+## The in-session psychology mostly works
 
-### 1. Why free beats cheap
+Shampanier, Mazar and Ariely offered people a Lindt truffle or a Hershey's Kiss, then knocked a cent off both so the Kiss went from 1¢ to free. People swung hard toward the Kiss even though the price gap between the two hadn't changed [1]. Their explanation is that free has no downside, so it feels better and not just cheaper (one critique argues standard economics can explain the result). For a massage business that means a free session will fill slots much faster than a $49 one. It's the tactic's strength, and as the next section shows, it's also the trap.
 
-Shampanier, Mazar and Ariely offered people a Lindt truffle or a Hershey's Kiss. When they knocked a cent off both, so the Kiss went from 1¢ to free, people swung hard toward the free one, even though the price *gap* between the two hadn't moved [1]. Their best explanation is emotional. Free has no downside, so it *feels* better, not just cheaper. (One critique argues standard economics can explain the result [1].)
+Reciprocity adds to it. In Regan's 1971 study a confederate either bought people a Coke or didn't, then asked them to buy raffle tickets; the people who got the Coke bought more, and the favor mattered more than whether they liked him [2]. A free massage is a much bigger gift than a Coke. But reciprocity works like a debt, and saying yes to the paid half pays it off. The client who extends walks out feeling square. The one who declines may walk out feeling a little awkward, which is a bad mood to be in when deciding whether to rebook.
 
-**What that means here:** a free massage will fill your slots way faster than a $49 one. That's the tactic's real strength. It's also the trap, as you'll see in section 5.
+Then there's the timing of the ask. Loewenstein's hot-cold empathy gap describes how people in a strong physical state (hungry, in pain, deep in pleasure) overvalue whatever feeds that state and can't predict how they'll feel once it passes [3]. Fifteen minutes into a massage the client is in exactly that state, and "want to keep going?" will get a different answer than it would at the front desk. This is the most effective part of the script, and the reel handles the ethics better than I expected. The client hears the setup and the price before lying down, so the halfway question is a check-in they already agreed to. That respects what the ABMP Code of Ethics puts first, the client's right to decide what happens in the session [9]. They still decide while blissed out, though, which is why it works. The fairest version makes "no thanks, I'll finish my free half" sound like a completely normal answer.
 
-### 2. Reciprocity: a gift that wants something back
+The pause itself stacks a few more effects. Nelson and Meyvis found that interrupting a pleasant experience, including time in a massage chair, made the rest of it more enjoyable because the break resets how fast you get used to it [4]; a follow-up found the same for TV with ad breaks. So the pause doesn't ruin the massage, and it can make the second half feel better if the client pays for it. Kahneman, Knetsch and Thaler found people wanted about twice as much to give up a mug they owned as buyers would pay for it [5], and halfway through, the full session already feels like the client's. Something cut off halfway also tends to stay on your mind (the Zeigarnik idea, though the evidence for the classic memory effect is weaker than its reputation).
 
-In Regan's 1971 study, a confederate either bought people a Coke or didn't, then asked them to buy raffle tickets. People who got the Coke bought more tickets, and the favour mattered more than whether they even liked the guy [2]. A free massage is a much bigger gift than a Coke, and it comes with touch and one-on-one attention.
+One cost cuts the other way. People judge an experience mostly by its best moment and its ending [11]. If the client says no, the free session ends with a sales question and then getting dressed, and that's what they'll remember.
 
-The catch is that reciprocity creates a *debt*, and saying yes to the paid extension pays it off. After that, the obligation's gone. The client who extends feels square. The client who says no might feel a bit awkward, and that's not the feeling you want them walking out with when they decide whether to rebook.
+The reel's up-front disclosure also handles the biggest risk on the persuasion side. Friestad and Wright's Persuasion Knowledge Model describes a "change of meaning": once people realize they're being sold to, they reread everything before it and trust the seller less [8]. A free massage that turns into a pitch without warning would be exactly that moment, like a timeshare tour. Telling people at booking moves that moment to when walking away costs nothing. There's probably still some pushback (people can feel pressured after getting something free), which is why the model keeps a smaller penalty for people who decline. For what it's worth, the small-ask-then-big-ask strategy this resembles, foot-in-the-door, does replicate, but Beaman et al.'s meta-analysis called the effect weak and nearly half the studies found nothing or the opposite [12].
 
-### 3. Asking at peak relaxation
+## Who comes in when it's free
 
-This is Loewenstein's hot-cold empathy gap. When you're in a strong physical state (hungry, craving something, in pain, deep in pleasure), you overvalue whatever feeds that state right now, and you're bad at predicting how you'll feel once you calm down [3]. Fifteen minutes into a massage, the client is right in that state. Ask "want to keep going?" then and you'll get a different answer than you would at the front desk.
+This is where the commenters were right, and the reel never mentions it.
 
-It's the most effective part of the script. The reel does soften the ethics in one big way: the client hears the setup and the price *before* lying down, so the halfway question is a check-in they already agreed to, not an ambush. Agreeing up front respects what the ABMP Code of Ethics puts front and centre: the client's right to decide what happens in the session [9]. But they still make the call while they're blissed out. That's why the timing works. The fairest version also makes "no thanks, I'll finish my free half" feel like a normal, easy answer.
+Datta, Foubert and van Heerde studied 16,512 customers of a European digital-TV provider. Customers who came in through free trials had 59% lower lifetime value than regular customers, and press coverage of the paper said they stayed about one third as long [6].
 
-### 4. The pause: interruption, loss and unfinished business
+Dholakia's surveys of Groupon merchants at Rice University tell the same story for local services. In the 2011 study of 324 businesses, 80% of deal users were new customers, but only 19.9% came back and paid full price, and 26.6% of businesses lost money on the promotion [7]. In the 2010 study, businesses that sold more than 1,000 deals were less likely to profit, because deal users crowded out regulars paying full price. There's one point in the reel's favor here. In the 2011 survey more than 70% of health, services and special-event businesses (massage falls in there) made money on their deal, far more than restaurants (43.6%), probably because an extra session costs little to deliver. So the first free visit isn't the problem. How few people come back is.
 
-Three effects stack up at the pause:
+Reviews don't save it either. Byers, Mitzenmacher and Zervas found merchants' Yelp ratings dropped on average after Groupon deals, most likely from a worse fit between business and customer and not from worse service [10].
 
-- **Breaks make pleasure stronger.** Nelson and Meyvis found that interrupting a pleasant experience, including time in a massage chair, made the rest of it more enjoyable, because the break resets how fast you get used to it [4]. Their follow-up found the same thing for TV with ad breaks. So the pause doesn't ruin the massage. It makes the second half feel better, *if* the client pays for it.
-- **Endowment and loss aversion.** Kahneman, Knetsch and Thaler found people wanted roughly twice as much to give up a mug they owned as buyers would pay for it [5]. Halfway in, the full session already feels like *yours*. Stopping now feels like losing something, not passing on something.
-- **The Zeigarnik pull.** Something cut off halfway tends to stay on your mind. (It's a popular idea, but the evidence for the classic memory effect is weaker than its reputation.)
+Price works as a filter on who shows up, and free switches the filter off. It's worth noticing that the industry's established version is a discounted intro, not a free one: Massage Envy franchises offered a $49 first session that led into a $59-a-month membership [13].
 
-There's also a **peak-end** cost. People judge an experience mostly by its best moment and how it ended [11]. If the client says no, the last thing that happens in the free session is a sales pitch, then getting dressed. That's the ending they'll remember.
+## What the model says
 
-### 5. Who actually shows up for free
-
-This is where the commenters were right and the reel didn't say a word.
-
-- **Datta, Foubert and van Heerde** looked at 16,512 customers of a European digital-TV provider. People who came in through free trials had **59% lower** lifetime value than regular customers, and press coverage of the paper said they stayed about **one-third** as long [6].
-- **Dholakia's Groupon surveys** (Rice University): in the 2011 study of 324 businesses, **80%** of deal users were new customers, but only **19.9%** came back to pay full price, and **26.6%** of businesses lost money on the promotion [7]. In the 2010 study, businesses that sold more than 1,000 deals were less likely to make money, because deal users crowded out the regulars paying full price. One point for the reel: in the 2011 survey, more than 70% of health, services and special-event businesses (massage falls in there) made money on their deal, way more than restaurants (43.6%). A session doesn't cost much extra to deliver, which helps. The problem is how few people come back, not that the first visit loses money.
-- **Byers, Mitzenmacher and Zervas** found that merchants' Yelp ratings dropped on average after they ran Groupon deals. The likely reason is a worse fit between business and customer, not worse service [10]. So don't assume free sessions mean great reviews.
-
-A free offer doesn't just bring in more people. It brings in *different* people. Price works as a filter, and free switches it off.
-
-### 6. Why saying the price up front matters
-
-Friestad and Wright's Persuasion Knowledge Model describes a "change of meaning." Once someone realises they're being sold to, they reread everything that came before and trust the seller less [8]. A free massage that suddenly turns into a sales pitch is exactly that moment, like a timeshare tour or a gym visit that ends in a hard sell.
-
-The reel's up-front disclosure takes most of the sting out. There's no hidden move to discover, so that change of meaning happens at booking, when walking away costs nothing, not halfway through on the table. You'll still get some pushback (people can feel pressured to say yes after getting something free), which is why the model keeps a smaller penalty for people who decline.
-
-The foot-in-the-door research is a good reality check here. Starting with a small ask to land a bigger one does replicate, but Beaman et al.'s meta-analysis called the effect weak, and nearly half the studies found nothing or the opposite [12].
-
-### 7. What the model says
-
-`code/funnel_sim.py` turns each of those effects into a dial (assumed values, not measured ones) and runs four strategies on 40 intro clients over 12 months:
+`code/funnel_sim.py` turns each of these effects into a dial (assumed values, not measured ones) and runs four strategies on 40 intro clients over 12 months:
 
 ```
 strategy                           12-mo rev  profit* hands-on h  free h  $/hour regulars@m6 extended
@@ -120,35 +90,26 @@ Intro clients needed to end month 6 with 4.0 regulars (D's result):
   D. Full price + guarantee             40
 ```
 
-How to read it:
+Strategies A and B come out almost even on revenue, but B keeps more regulars. That's because the default run assumes a fairly harsh backlash, where people who decline the extension keep only 60% of their intent to rebook. The break-even scan shows the pause pitch wins whenever decliners keep more than about 55%, and since the reel discloses the price up front, the real backlash is probably milder than my default. Nobody has measured this for massage, and it's the number I'd test first.
 
-- **A and B are basically tied on revenue, but B keeps more regulars.** The default run assumes a pretty harsh backlash: people who decline keep only 60% of their intent to rebook. The break-even scan shows the pitch wins whenever decliners keep more than about 55%. Since the reel tells people the price up front, the real backlash is probably milder than that, which tilts things toward the reel. Nobody's measured this for massage. It's the number to test.
-- **The biggest lever is who walks in.** Switching off adverse selection on its own raises strategy A's revenue by about 70% (3,913 → 6,605). Reciprocity and the hot state help A too, but only by about 500–600 each. Who shows up beats all the in-session psychology combined.
-- **Using the same number of clients flatters the paid options.** Strangers willing to pay full price are much harder to find than people who'll take something free. The fairer comparison is the second table: free needs roughly **2.5–3×** as many intro clients to build the same group of regulars. If free slots really are that much easier to fill and your calendar's empty anyway, free can still make sense. If your hours are already the bottleneck, it doesn't.
-- **"Keep going until you're at capacity" is the risky part.** The reel assumes repeat clients fill your calendar before the free sessions do. At these retention rates, about 100–130 free sessions get you about 4 regulars by month 6. Your hours fill up with free sessions long before the regulars show up, which is exactly the burnout the commenters warned about.
+The single biggest lever is who walks in. Switching off adverse selection by itself raises strategy A's revenue by about 70% (3,913 to 6,605). Reciprocity and the hot state each add only about 500–600. Who shows up beats all the in-session psychology put together.
 
-## Apply it
+Comparing strategies on the same 40 clients flatters the paid options, since strangers willing to pay full price are much harder to find than people who'll take something free. The second table is the fairer comparison: free needs about 2.5 to 3 times as many intro clients to build the same group of regulars. If free slots really are that much easier to fill and your calendar is empty anyway, free can still make sense. If your hours are already the bottleneck, it doesn't. And the reel's "keep going until you're at capacity" is the riskiest part. At these retention rates about 100–130 free sessions get you about 4 regulars by month 6, so free sessions fill your hours long before the regulars arrive. That's the burnout the commenters were warning about.
 
 ```bash
 python3 code/funnel_sim.py
 python3 code/funnel_sim.py --preset dog-daycare
 ```
 
-Each preset lives in the `PRESETS` dict at the top of the file. Copy one and change the price, how often regulars come, the client types and the psychology dials to match your business. Full output and parameter notes are in [`code/README.md`](code/README.md).
+Each preset lives in the `PRESETS` dict at the top of the file. Copy one and change the price, visit frequency, client types and psychology dials to match a business. Full output and parameter notes are in [`code/README.md`](code/README.md).
 
-If you want what's good about the free session without the downsides:
+If I were running a practice, I'd keep the up-front disclosure (at booking and again before the session) and charge a little instead of nothing, since even $20–49 screens out a lot of pure deal-seeking (strategy C) without much of a barrier. I'd give any free slots to people with a real reason to become regulars, like referrals from current clients, local employers or people with a specific problem I treat, and cap them at something like four a week so they never push out paying clients (Dholakia found the deals that oversold were the ones that lost money [7]). And I'd track one number: whether people who turn down an extension rebook less often than people who were never asked. That rate decides whether the pause pitch helps or hurts.
 
-1. **Keep the up-front disclosure.** It's the best part of the script. Say the setup and the price when they book and again before they lie down, and make "no thanks" sound normal.
-2. **Charge a little instead of nothing.** Even $20–49 screens out a lot of pure deal-seeking (strategy C) and still keeps the barrier low.
-3. **Be picky about who gets the free slot.** Give it to people with a real reason to become regulars: referrals from current clients, local employers, people with a specific problem you treat. Not just anyone who clicks.
-4. **Cap the free slots.** Set a weekly limit (say, 4 free slots) so free hours never push out paying clients. Dholakia found the deals that oversold were the ones that lost money [7].
-5. **Track the one number nobody knows.** Check whether people who turn down an extension rebook less than people who were never asked. That one rate tells you if the pause pitch helps or hurts.
+## The same idea for a dog business
 
-### The dog-business version
+Dog PPL, the members' club for dogs that opened in LA, uses the filtering half of this psychology without giving anything away. Membership is about $120 per dog per month, and every dog has to pass an in-person behavior assessment first [14][15]. That one step screens out bad fits, makes membership feel exclusive and gets a small commitment up front, which is the fix for the adverse-selection problem above.
 
-Dog PPL, the members' club for dogs that opened in LA, uses the *filter* half of this psychology without giving anything away. Membership is about $120 per dog per month, and every dog has to pass an in-person behavior assessment first [14][15]. That one step weeds out bad fits, makes membership feel exclusive, and gets a small commitment up front. It's exactly the fix for the adverse-selection problem above.
-
-The same effects carry over to dogs, with one twist: owners are emotionally invested, and a happy dog is easy to see. A photo or 10-second clip of the dog playing is the "hot state," and it reaches the owner wherever they are.
+The effects carry over to dogs with one difference: owners are emotionally invested, and a happy dog is easy to show. A photo or a ten-second clip of the dog playing does the work of the hot state, and it reaches the owner wherever they are.
 
 | Effect | Massage version | Dog version |
 |---|---|---|
@@ -159,7 +120,7 @@ The same effects carry over to dogs, with one twist: owners are emotionally inve
 | Adverse selection | Free attracts bargain hunters | Free attracts people looking for free off-leash space. Charge a small assessment fee and credit it toward the first month. |
 | Peak-end | Don't end on a sales pitch | End on the dog: a tired, happy pup and a "report card" text with photos at pickup |
 
-**What the dog-daycare preset shows** (`--preset dog-daycare`, all values illustrative):
+The dog-daycare preset (`--preset dog-daycare`, all values illustrative):
 
 ```
 strategy                           12-mo rev  profit*   dog-days    free  $/unit regulars@m6 extended
@@ -170,13 +131,11 @@ C. $25 assessment day (credit)        23,236   20,571        444       0      52
 D. Full price first day               28,051   24,991        510       0      55         6.1      0.0
 ```
 
-- **When the money's in repeat visits, the mid-visit upsell barely pays.** Finishing the day earns you about $27. A regular is worth about 6 days a month. Even with a mild backlash (people who decline keep 85% of their intent to come back), the upsell loses to just making the offer at pickup. It only breaks even if saying no causes zero backlash. The more your revenue comes from repeat visits, the more you should protect the rebook instead of squeezing the first visit.
-- **The paid $25 assessment (credited back) is the sweet spot.** It builds about 60% more regulars than a free trial from the same number of intro dogs. Basically Dog PPL's model in miniature.
-- **Who shows up still matters most.** Removing the deal-seeker effect raises strategy A's revenue by 60% (15,058 → 24,204).
+Here the mid-visit upsell barely pays, because the money is in repeat visits. Finishing the day earns about $27, while a regular is worth about 6 days a month. Even with a mild backlash (decliners keep 85% of their intent to come back), the upsell loses to making the offer at pickup, and it only breaks even if saying no causes no backlash at all. The paid $25 assessment, credited back, builds about 60% more regulars than a free trial from the same number of intro dogs, which is basically Dog PPL's model in miniature. And who shows up still matters most: removing the deal-seeker effect raises strategy A's revenue by 60% (15,058 to 24,204). The more a business depends on repeat visits, the more it should protect the rebook over squeezing the first visit.
 
 ## Assumptions
 
-Every number in the model is a dial, not a measurement. Here's what each one's based on.
+Every number in the model is a dial, not a measurement.
 
 | Parameter | Massage | Dog daycare | Anchored to |
 |---|---|---|---|
@@ -190,21 +149,11 @@ Every number in the model is a dial, not a measurement. Here's what each one's b
 | Rebook kept by people who decline the upsell | 60% | 85% | Unmeasured. The key number to test [8] |
 | Retention after a free (zero-price) start | ×0.92 | ×0.94 | Direction from [1]; size is a guess |
 
-## Takeaways
+These numbers are illustrative, not fitted to any real practice. The reel says "upgrade halfway through" without saying to what, so the model assumes a 30-minute free session that can be extended to a paid 60 minutes.
 
-- The tactic stacks real effects: free, reciprocity, a hot state, endowment and interruption. That's why it *feels* like it should work.
-- What free really changes is **who** walks in, and that matters more than any persuasion on the table.
-- The halfway "want to keep going?" is the most persuasive moment you've got. Telling people up front is what stops it from costing you their trust.
-- Charging a little, or giving free sessions only to the right people and making the offer afterwards, keeps most of the upside.
-- The number that decides everything (how much saying no to an extension hurts rebooking) hasn't been measured. Test it before you scale.
-- The more a business runs on repeat visits (daycare, memberships), the less a first-visit upsell is worth next to protecting the rebook.
+## Things I couldn't answer
 
-## Open questions
-
-- Do clients who turn down a mid-session extension actually rebook less? There's no massage-specific data. It's the key input to the model.
-- Does the Nelson & Meyvis interruption boost still happen when the break comes with a price tag, or does the sales framing cancel it out?
-- How much does practitioner burnout cost (lost hours, injury, shorter careers) once free sessions fill a calendar? The model doesn't count therapist time.
-- Would a "pay what you think it was worth" first session get the reciprocity without the selection problem that free brings?
+The most important missing number is whether clients who turn down a mid-session extension actually rebook less. There's no massage-specific data on it, and the whole comparison between A and B hangs on it. I'd also like to know whether the Nelson and Meyvis interruption boost survives when the break comes with a price attached, or whether the sales framing cancels it. The model doesn't count therapist time at all, so it can't say what burnout costs once free sessions fill a calendar (lost hours, injuries, shorter careers). And a "pay what you think it was worth" first session might get the reciprocity without the selection problem, which would be an interesting thing to test.
 
 ## Sources
 
@@ -224,5 +173,4 @@ Every number in the model is a dial, not a measurement. Here's what each one's b
 14. [The Hollywood Reporter on Dog PPL's members-only dog club](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/members-only-dog-park-hollywood-pets-1236405496/): LA memberships from $120/month
 15. [InsideHook on Dog PPL's expansion to New York](https://www.insidehook.com/leisure/dog-ppl-opening-brooklyn-location-member-club/amp): $120 per dog per month in LA, $25 for each extra dog, behavior assessment required
 
----
-*Assumptions:* the model's numbers are illustrative, not fitted to any real practice. The reel says "upgrade halfway through" without saying to what, so the model assumes a 30-minute free session that can be extended to a paid 60 minutes. I summarised the reel in my own words from its audio and captions. No transcript is reproduced here.
+Started from [this reel by @elliotmanson_](https://www.instagram.com/reel/DeajmNQzkIk/), October 13, 2026. I summarized it in my own words from its audio and captions; no transcript is reproduced here.
